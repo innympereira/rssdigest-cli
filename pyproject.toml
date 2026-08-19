@@ -1,0 +1,9 @@
+[project]
+name = "rssdigest-cli"
+version = "0.1.0"
+description = "Collect RSS and Atom feeds into a compact Markdown digest."
+authors = [{ name = "innympereira" }]
+requires-python = ">=3.10"
+
+[project.scripts]
+rssdigest = "src.rssdigest:main"
