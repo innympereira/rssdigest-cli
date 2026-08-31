@@ -1,0 +1,3 @@
+# one feed URL or local path per line
+https://lwn.net/headlines/rss
+https://notes.test/feed.xml
